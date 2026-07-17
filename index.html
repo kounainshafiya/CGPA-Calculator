@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> CGPA Calculator</title>
+        <link rel ="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div>
+            <form>
+            <h1> CGPA Calculator</h1>
+            <label> DSA Grade point:</label>
+            <input type= "number" id= "dsa">
+
+            <label> DSA credits:</label>
+            <input type="number" id="dsaCredit">
+
+            <br> <br>
+
+            <label> OOP Grade points:</label>
+            <input type="number" id="oop">
+
+            <label> OOP credits:</label>
+            <input type="number" id="oopCredit">
+
+            <br> <br>
+
+            <label> Maths Grade point:</label>
+            <input type="number" id="math">
+
+            <label> Maths credits:</label>
+            <input type="number" id="mathCredit">
+
+
+            <br> <br>
+            <label> Web programming Grade point:</label>
+            <input type ="number" id="web">
+
+            <label> web credits:</label>
+            <input type="number" id="webCredit">
+
+            <br> <br>
+
+        </div>
+        
+    <!-- All your input fields go here -->
+
+    <button type="button" onclick="calculateCGPA()">Calculate</button>
+    <button type="reset" onclick="clearResult()">Reset</button>
+    <h2 id="result"></h2>
+</form>
+        <script src="script.js"></script>
+    </body>
+</html>
